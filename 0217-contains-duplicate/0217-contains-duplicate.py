@@ -4,5 +4,6 @@ class Solution:
         for k, n in enumerate(nums):
             if n in hashset:
                 return True
-            hashset[n] = k
+            else:
+                hashset[n]=k
         return False
