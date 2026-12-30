@@ -1,12 +1,8 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        hset = set()
-        for key , value in enumerate(nums) :
-            if value in hset:
+        hashset = {}
+        for k, n in enumerate(nums):
+            if n in hashset:
                 return True
-            hset.add(value)
+            hashset[n] = k
         return False
-
-
-    
-    
